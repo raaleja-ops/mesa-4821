@@ -1,0 +1,9 @@
+POKINO - web para publicar en GitHub Pages
+
+1. En GitHub crea un repositorio nuevo PUBLICO (Pages es gratis en repositorios publicos). Ponle un nombre discreto, por ejemplo mesa-4821, y deja la descripcion vacia.
+2. Add file > Upload files: sube index.html, manifest.webmanifest, sw.js, robots.txt, icon-192.png e icon-512.png. Commit changes.
+3. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
+4. En 1-2 minutos Pages muestra la direccion de la web. Compartela con los jugadores.
+5. Cada uno la abre en el movil y elige Anadir a pantalla de inicio. Tras la primera carga funciona sin conexion.
+
+Para actualizar la app: sustituye index.html y cambia pokino-v4 por pokino-v5 en sw.js.
